@@ -1,9 +1,17 @@
-# Java
+# Compiled files
 *.class
+out/
+
+# IntelliJ
+.idea/
+*.iml
 
 # VS Code
 .vscode/
 
-# OS files
+# OS
 .DS_Store
 Thumbs.db
+
+# Jar (optional remove)
+*.jar
