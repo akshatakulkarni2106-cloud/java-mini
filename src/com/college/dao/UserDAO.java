@@ -111,6 +111,7 @@ public class UserDAO {
                 int rows = ps.executeUpdate();
                 if (rows > 0) {
                     setLastError("Registration successful.");
+                    
                     return true;
                 }
                 setLastError("Registration failed. Please try again.");
